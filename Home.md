@@ -6,4 +6,4 @@
 
 [3. PikaScript标准开发流程](3.-PikaScript-%E6%A0%87%E5%87%86%E5%BC%80%E5%8F%91%E6%B5%81%E7%A8%8B)
 
-[4. PikaScript 内核Api](【04】PikaScript 内核Api)
+[4. PikaScript 内核Api](4.-PikaScript-%E5%86%85%E6%A0%B8Api)
